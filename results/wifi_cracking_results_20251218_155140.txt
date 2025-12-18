@@ -1,0 +1,21 @@
+================================================================================
+RESULTADOS DE DESENCRIPTACIÓN WIFI
+================================================================================
+Fecha: 2025-12-18 15:51:40
+================================================================================
+
+TARGET FILE: prueba1.cap
+TARGET BSSID: 64:85:05:E7:C0:78
+TARGET ESSID: VILLA SCHOOL
+ENCRYPTION TYPE: WPA
+HANDSHAKE VALID: True
+ATTACK RESULTS: {'non_dictionary': {'final_success': False, 'password': None, 'successful_method': None, 'attempts_summary': [{'success': False, 'password': None, 'attempts': 122, 'method': 'default_passwords', 'time_elapsed': 0.5577452182769775}, {'success': False, 'password': None, 'attempts': 72, 'method': 'smart_patterns', 'time_elapsed': 0.27309370040893555}, {'success': False, 'password': None, 'attempts': 115, 'method': 'hybrid_no_dict', 'time_elapsed': 0.44171142578125}], 'total_time': 1.2732505798339844}}
+FINAL PASSWORD: None
+SUCCESSFUL METHOD: None
+TOTAL ATTEMPTS: 0
+TOTAL TIME: 3.2969446182250977
+SUCCESS: False
+
+================================================================================
+FIN DEL REPORTE
+================================================================================

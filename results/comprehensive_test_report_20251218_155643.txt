@@ -1,0 +1,64 @@
+
+REPORTE DE PRUEBAS - WiFiDecipher
+=====================================
+Fecha: 2025-12-18 15:56:43
+
+1. HERRAMIENTAS DEL SISTEMA
+   - Herramientas disponibles: 3
+   - Herramientas faltantes: 0
+   - Sistema listo: ✅ SÍ
+   - Wordlists encontradas: 3
+
+2. ANÁLISIS DE ARCHIVOS .CAP
+   - Archivos probados: 2
+   
+
+   prueba1.cap:
+   - Handshake válido: ✅ SÍ
+   - Redes encontradas: 0
+   - Handshakes detectados: 1
+   - Errores: 0
+   - Mejor objetivo: VILLA SCHOOL (WPA)
+
+   prueba2.cap:
+   - Handshake válido: ✅ SÍ
+   - Redes encontradas: 0
+   - Handshakes detectados: 1
+   - Errores: 0
+   - Mejor objetivo: SANTIAGO 2.4G (WPA)
+
+3. ATAQUES SIN DICCIONARIO
+   - Archivos probados: 2
+   - Éxitos totales: 0
+   - Total de intentos: 246
+
+   prueba1.cap:
+   - Éxito: ❌ NO
+   - Contraseña: None
+   - Método exitoso: N/A
+   - Tiempo total: 0.39s
+
+   prueba2.cap:
+   - Éxito: ❌ NO
+   - Contraseña: None
+   - Método exitoso: N/A
+   - Tiempo total: 0.47s
+
+4. ATAQUES CON DICCIONARIO
+   - Archivos probados: 2
+   - Éxitos: 0
+
+5. ATAQUES DIRECTOS
+   - Archivos probados: 2
+   - Éxitos: 0
+
+RESUMEN FINAL
+=============
+Sistema funcional: ✅ SÍ
+Handshakes detectados: ✅ SÍ
+Contraseñas encontradas: ❌ NO
+
+RECOMENDACIONES
+===============
+- El sistema WiFiDecipher está funcionando correctamente
+- Todos los módulos están operativos

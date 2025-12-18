@@ -1,0 +1,21 @@
+================================================================================
+RESULTADOS DE DESENCRIPTACIÓN WIFI
+================================================================================
+Fecha: 2025-12-18 15:59:48
+================================================================================
+
+TARGET FILE: /home/kali/Desktop/prueba1.cap
+TARGET BSSID: 64:85:05:E7:C0:78
+TARGET ESSID: VILLA SCHOOL
+ENCRYPTION TYPE: WPA
+HANDSHAKE VALID: True
+ATTACK RESULTS: {'dictionary': {'success': False, 'password': None, 'wordlist_name': 'test_wordlist.txt', 'attempts': 0, 'time_elapsed': 0.10631895065307617, 'method': 'dictionary', 'tool_used': None, 'wordlist_info': {'line_count': 10, 'file_size_mb': 8.487701416015625e-05, 'estimated_seconds': 0.005, 'estimated_time_formatted': '0s', 'time_category': 'muy_rápido'}}}
+FINAL PASSWORD: None
+SUCCESSFUL METHOD: None
+TOTAL ATTEMPTS: 0
+TOTAL TIME: 0.6899058818817139
+SUCCESS: False
+
+================================================================================
+FIN DEL REPORTE
+================================================================================

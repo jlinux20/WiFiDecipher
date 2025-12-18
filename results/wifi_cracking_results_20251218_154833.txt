@@ -1,0 +1,21 @@
+================================================================================
+RESULTADOS DE DESENCRIPTACIÓN WIFI
+================================================================================
+Fecha: 2025-12-18 15:48:33
+================================================================================
+
+TARGET FILE: prueba1.cap
+TARGET BSSID: 
+TARGET ESSID: 
+ENCRYPTION TYPE: Unknown
+HANDSHAKE VALID: False
+ATTACK RESULTS: {}
+FINAL PASSWORD: None
+SUCCESSFUL METHOD: None
+TOTAL ATTEMPTS: 0
+TOTAL TIME: 0.5388994216918945
+SUCCESS: False
+
+================================================================================
+FIN DEL REPORTE
+================================================================================

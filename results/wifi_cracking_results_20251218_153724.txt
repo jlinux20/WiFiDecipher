@@ -1,0 +1,21 @@
+================================================================================
+RESULTADOS DE DESENCRIPTACIÓN WIFI
+================================================================================
+Fecha: 2025-12-18 15:37:24
+================================================================================
+
+TARGET FILE: /home/kali/Desktop/prueba1.cap
+TARGET BSSID: 
+TARGET ESSID: 
+ENCRYPTION TYPE: Unknown
+HANDSHAKE VALID: False
+ATTACK RESULTS: {}
+FINAL PASSWORD: None
+SUCCESSFUL METHOD: None
+TOTAL ATTEMPTS: 0
+TOTAL TIME: 1.3676061630249023
+SUCCESS: False
+
+================================================================================
+FIN DEL REPORTE
+================================================================================

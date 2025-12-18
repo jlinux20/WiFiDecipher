@@ -1,0 +1,21 @@
+================================================================================
+RESULTADOS DE DESENCRIPTACIÓN WIFI
+================================================================================
+Fecha: 2025-12-18 15:52:06
+================================================================================
+
+TARGET FILE: prueba2.cap
+TARGET BSSID: D4:01:45:60:6B:06
+TARGET ESSID: SANTIAGO 2.4G
+ENCRYPTION TYPE: WPA
+HANDSHAKE VALID: True
+ATTACK RESULTS: {'non_dictionary': {'final_success': False, 'password': None, 'successful_method': None, 'attempts_summary': [{'success': False, 'password': None, 'attempts': 126, 'method': 'default_passwords', 'time_elapsed': 0.2642052173614502}, {'success': False, 'password': None, 'attempts': 75, 'method': 'smart_patterns', 'time_elapsed': 0.18547892570495605}, {'success': False, 'password': None, 'attempts': 131, 'method': 'hybrid_no_dict', 'time_elapsed': 0.24930095672607422}], 'total_time': 0.699164867401123}}
+FINAL PASSWORD: None
+SUCCESSFUL METHOD: None
+TOTAL ATTEMPTS: 0
+TOTAL TIME: 1.3456730842590332
+SUCCESS: False
+
+================================================================================
+FIN DEL REPORTE
+================================================================================
